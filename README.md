@@ -1,4 +1,5 @@
 # Hospital Performance Dashboard
+## Tableau Visualization Dashboard : https://public.tableau.com/app/profile/manideep.reddy.patlolla/viz/HospitalPerformanceAnalyticsDashboard_17816331979230/HospitalPerformanceAnalyticsDashboard?publish=yes
 
 An exploratory data analysis project for hospital performance reporting and dashboard preparation. The workspace centers on a single notebook, [notebooks/EDA.ipynb](notebooks/EDA.ipynb), which loads a patient-level hospital dataset, performs basic data quality checks, engineers a small set of derived categories, and generates publication-ready visualizations in the [images](images) folder.
 
